@@ -17,8 +17,9 @@ i am making it for teenagers because i think they play games more and this needs
 - Hinge
   - iron
 ## implications
-### Intellectual Property
-usability
-functionality
-Aesthetics
-
+###  Intellectual Property
+i will make sure that i wont copy others by not looking at their work
+### functionality
+i will make sure the lid open and close perfectly
+### Aesthetics
+i will make it good look by adding dark wood and iron
